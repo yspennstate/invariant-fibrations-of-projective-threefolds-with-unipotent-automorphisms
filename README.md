@@ -8,4 +8,4 @@ We consider an automorphism of a smooth complex projective threefold whose actio
 
 Paper: [Paik_Shmalo_Cantat.pdf](Paik_Shmalo_Cantat.pdf)
 
-DOI: [10.5281/zenodo.25153977](https://doi.org/10.5281/zenodo.25153977)
+DOI: [10.5281/zenodo.25153976](https://doi.org/10.5281/zenodo.25153976)
